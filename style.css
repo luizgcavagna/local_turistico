@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+:root {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+}
+body {
+    background-color: #F5F4F0;
+}
+main {
+    width: 1120px;
+    margin: 88px auto 65px;
+}
+p {
+    color: #333333;
+}
+.headline {
+    color: #E1624F;
+    font-weight: bold;
+    font-size: 16px;
+}
+h1, h2, h3 {
+    color: #1B1B1B;
+    font-weight: bold;
+}
+h1 { 
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+h3 {
+    font-size: 28px;
+}
+main img {
+    border-radius: 28px;
+}
+.description {
+    font-style: italic;
+    text-align: center;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin: 24px 0 44px;
+}
+hr {
+    color: #D9D9D9;
+}
+.middle-hr {
+    margin-bottom: 64px;
+}
+.second-headline {
+    margin-bottom: 4px;
+}
+.description-2 {
+    margin-bottom: 64px;
+}
+
+section {
+    margin-bottom: 48px;
+}
+section img + h3 {
+    margin-top: 20px;
+}
+section h3 + p {
+    margin-top: 4px;
+}
+.qualities {
+    margin-top: 20px;
+}
+.qualities span {
+    color: #0C51A7;
+}
+._pink {
+    color: #E5245E;
+}
+.end-hr {
+    margin-bottom: 40px;
+}
+.end-description {
+    text-align: center;
+}
+footer {
+    margin-bottom: 48px;
+}
+footer p {
+    text-align: center;
+}
+footer img {
+    vertical-align: middle;
+}
